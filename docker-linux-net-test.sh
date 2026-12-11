@@ -8,7 +8,7 @@
 #   those same syscalls and routes them through the NetBSD rump TCP/IP stack.
 #
 # Requirements: Docker with linux/arm64 support (or native aarch64 host).
-# Usage: bash userspace/meow/docker-linux-net-test.sh
+# Usage: bash userspace/devtools/meow/docker-linux-net-test.sh
 
 set -euo pipefail
 cd "$(dirname "$0")"
