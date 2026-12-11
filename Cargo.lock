@@ -38,6 +38,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "akuma-boot"
+version = "0.1.0"
+dependencies = [
+ "akuma-primitives",
+]
+
+[[package]]
+name = "akuma-cpu"
+version = "0.1.0"
+
+[[package]]
+name = "akuma-not-even-once"
+version = "0.1.0"
+
+[[package]]
+name = "akuma-primitives"
+version = "0.1.0"
+dependencies = [
+ "akuma-cpu",
+ "akuma-not-even-once",
+]
+
+[[package]]
 name = "base16ct"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -303,6 +326,7 @@ dependencies = [
 name = "libakuma"
 version = "0.1.0"
 dependencies = [
+ "akuma-boot",
  "talc",
 ]
 
